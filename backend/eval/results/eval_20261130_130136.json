@@ -1,0 +1,1090 @@
+{
+  "summary": {
+    "questions": 33,
+    "answerable": 27,
+    "should_refuse": 6,
+    "k": 5,
+    "hit@5": 1.0,
+    "recall@5": 1.0,
+    "mrr": 0.9629629629629629,
+    "false_retrieval_refusals": 0,
+    "llm_errors": 0,
+    "empty_answers": 0,
+    "answer_success_rate": 1.0,
+    "refusal": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "tn": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0
+    },
+    "citation_rate": 1.0,
+    "valid_citation_rate": 1.0,
+    "latency_ms_avg": 2563,
+    "latency_ms_p95": 6945
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "component_id": "LeftVentricle",
+      "question": "Why is the wall of the left ventricle thicker than the right?",
+      "should_refuse": false,
+      "expected": [
+        "LeftVentricle:anatomy:0"
+      ],
+      "retrieved": [
+        "LeftVentricle:anatomy:0",
+        "LeftVentricle:clinical_correlation:4",
+        "LeftVentricle:blood_supply:2",
+        "LeftVentricle:internal_features:1",
+        "LeftVentricle:clinical_correlation:3"
+      ],
+      "distances": [
+        0.199,
+        0.306,
+        0.346,
+        0.408,
+        0.462
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 815,
+      "answer": "The left ventricle pumps blood into the high‑pressure systemic circulation, so its wall is about two to three times thicker than that of the right ventricle to generate the required force [1]. Chronic pressure overload, such as from systemic hypertension or aortic stenosis, further thickens the wall, making it stiffer and impairing diastolic filling while increasing myocardial oxygen demand [2].",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q02",
+      "component_id": "LeftVentricle",
+      "question": "Which arteries supply the left ventricle?",
+      "should_refuse": false,
+      "expected": [
+        "LeftVentricle:blood_supply:2"
+      ],
+      "retrieved": [
+        "LeftVentricle:blood_supply:2",
+        "LeftVentricle:anatomy:0",
+        "LeftVentricle:internal_features:1",
+        "RightCoronaryArtery:anatomy:0",
+        "LeftVentricle:clinical_correlation:4"
+      ],
+      "distances": [
+        0.255,
+        0.278,
+        0.355,
+        0.321,
+        0.381
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1211,
+      "answer": "The left ventricle receives blood from three main coronary arteries. The anterior wall, apex and anterior two‑thirds of the interventricular septum are supplied by the anterior interventricular (left anterior descending) artery. The lateral wall is mainly supplied by the circumflex artery. The inferior (diaphragmatic) wall and posterior third of the septum are supplied by the posterior interventricular artery, usually a branch of the right coronary artery. [1][4]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q03",
+      "component_id": "LeftVentricle",
+      "question": "What are the complications of a left ventricular infarction?",
+      "should_refuse": false,
+      "expected": [
+        "LeftVentricle:clinical_correlation:3"
+      ],
+      "retrieved": [
+        "LeftVentricle:clinical_correlation:3",
+        "LeftVentricle:anatomy:0",
+        "LeftVentricle:clinical_correlation:4",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "LeftAnteriorDescendingArtery:clinical_correlation:1"
+      ],
+      "distances": [
+        0.281,
+        0.459,
+        0.471,
+        0.473,
+        0.492
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 6945,
+      "answer": "Complications of a left ventricular infarction include arrhythmias, papillary muscle rupture with acute mitral regurgitation (more often the posteromedial muscle), ventricular free‑wall or septal rupture, and later ventricular aneurysm. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q04",
+      "component_id": "LeftVentricle",
+      "question": "What causes concentric left ventricular hypertrophy?",
+      "should_refuse": false,
+      "expected": [
+        "LeftVentricle:clinical_correlation:4"
+      ],
+      "retrieved": [
+        "LeftVentricle:clinical_correlation:4",
+        "LeftVentricle:anatomy:0",
+        "LeftVentricle:internal_features:1",
+        "LeftVentricle:clinical_correlation:3",
+        "LeftVentricle:blood_supply:2"
+      ],
+      "distances": [
+        0.209,
+        0.353,
+        0.407,
+        0.467,
+        0.476
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 11305,
+      "answer": "Concentric left ventricular hypertrophy is caused by chronic pressure overload, such as that from systemic hypertension or aortic stenosis. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q05",
+      "component_id": "LeftVentricle",
+      "question": "What do the papillary muscles of the left ventricle do?",
+      "should_refuse": false,
+      "expected": [
+        "LeftVentricle:internal_features:1"
+      ],
+      "retrieved": [
+        "LeftVentricle:internal_features:1",
+        "LeftVentricle:blood_supply:2",
+        "LeftVentricle:anatomy:0",
+        "LeftVentricle:clinical_correlation:4",
+        "MitralValve:anatomy:0"
+      ],
+      "distances": [
+        0.285,
+        0.316,
+        0.406,
+        0.427,
+        0.497
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 6321,
+      "answer": "The papillary muscles anchor the chordae tendineae of the mitral valve, preventing cusp prolapse during systole. They are the anterolateral and posteromedial muscles of the left ventricle. [1][5]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q06",
+      "component_id": "LeftVentricle",
+      "question": "What happens if this artery is blocked?",
+      "should_refuse": false,
+      "expected": [
+        "LeftVentricle:clinical_correlation:3",
+        "LeftAnteriorDescendingArtery:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "LeftVentricle:clinical_correlation:3",
+        "LeftVentricle:clinical_correlation:4",
+        "LeftVentricle:anatomy:0",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "LeftAnteriorDescendingArtery:clinical_correlation:1"
+      ],
+      "distances": [
+        0.382,
+        0.414,
+        0.422,
+        0.438,
+        0.471
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 2605,
+      "answer": "Occlusion of the left anterior descending artery, which supplies the left ventricle, causes myocardial infarction of its territory. This typically produces an anterior wall infarction with ST elevation in precordial leads V1‑V4 and can impair pumping enough to lead to acute heart failure or cardiogenic shock. Complications include arrhythmias, papillary muscle rupture with acute mitral regurgitation, ventricular free‑wall or septal rupture, and later ventricular aneurysm. [1][5]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q07",
+      "component_id": "RightVentricle",
+      "question": "What is the moderator band?",
+      "should_refuse": false,
+      "expected": [
+        "RightVentricle:internal_features:1"
+      ],
+      "retrieved": [
+        "RightVentricle:internal_features:1",
+        "RightVentricle:anatomy:0",
+        "RightVentricle:clinical_correlation:2",
+        "HeartGeneral:blood_flow:1",
+        "LeftAnteriorDescendingArtery:anatomy:0"
+      ],
+      "distances": [
+        0.384,
+        0.439,
+        0.538,
+        0.611,
+        0.647
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 551,
+      "answer": "The moderator band (septomarginal trabecula) is a coarse trabecula of the right ventricle that runs from the interventricular septum to the base of the anterior papillary muscle and carries part of the right bundle branch of the conducting system. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q08",
+      "component_id": "RightVentricle",
+      "question": "What happens in a right ventricular infarction?",
+      "should_refuse": false,
+      "expected": [
+        "RightVentricle:clinical_correlation:2"
+      ],
+      "retrieved": [
+        "RightVentricle:clinical_correlation:2",
+        "RightVentricle:anatomy:0",
+        "RightVentricle:internal_features:1",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "RightCoronaryArtery:anatomy:0"
+      ],
+      "distances": [
+        0.274,
+        0.333,
+        0.42,
+        0.419,
+        0.44
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 610,
+      "answer": "A right ventricular infarction occurs when the right ventricle is damaged, often due to proximal occlusion of the right coronary artery. The failing right ventricle cannot deliver enough blood to the left heart, producing hypotension with distended neck veins and clear lungs; these patients are preload‑dependent. Chronic lung disease with pulmonary hypertension can lead to right ventricular hypertrophy and failure (cor pulmonale). [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q09",
+      "component_id": "RightVentricle",
+      "question": "Why is the right ventricle wall thinner than the left?",
+      "should_refuse": false,
+      "expected": [
+        "RightVentricle:anatomy:0"
+      ],
+      "retrieved": [
+        "RightVentricle:anatomy:0",
+        "RightVentricle:clinical_correlation:2",
+        "RightVentricle:internal_features:1",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "RightCoronaryArtery:anatomy:0"
+      ],
+      "distances": [
+        0.281,
+        0.375,
+        0.422,
+        0.487,
+        0.55
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1177,
+      "answer": "The right ventricle’s wall is thinner because it pumps blood into the pulmonary circulation, which is a low‑pressure system. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q10",
+      "component_id": "LeftAtrium",
+      "question": "Why do thrombi form in the left atrial appendage in atrial fibrillation?",
+      "should_refuse": false,
+      "expected": [
+        "LeftAtrium:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "LeftAtrium:clinical_correlation:1",
+        "LeftAtrium:anatomy:0",
+        "MitralValve:clinical_correlation:1",
+        "MitralValve:anatomy:0",
+        "HeartGeneral:blood_flow:1"
+      ],
+      "distances": [
+        0.251,
+        0.407,
+        0.58,
+        0.619,
+        0.642
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 2298,
+      "answer": "Thrombi form in the left atrial appendage during atrial fibrillation because blood stasis occurs there; the appendage is the most common site of clot formation, and an embolus can travel to the brain and cause stroke. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q11",
+      "component_id": "LeftAtrium",
+      "question": "Why can an enlarged left atrium cause difficulty swallowing?",
+      "should_refuse": false,
+      "expected": [
+        "LeftAtrium:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "LeftAtrium:clinical_correlation:1",
+        "LeftAtrium:anatomy:0",
+        "MitralValve:clinical_correlation:1",
+        "MitralValve:anatomy:0",
+        "HeartGeneral:coronary_dominance:0"
+      ],
+      "distances": [
+        0.481,
+        0.561,
+        0.574,
+        0.675,
+        0.743
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 18625,
+      "answer": "An enlarged left atrium can compress the esophagus, which lies directly behind it, leading to dysphagia. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q12",
+      "component_id": "LeftAtrium",
+      "question": "Which veins drain into the left atrium?",
+      "should_refuse": false,
+      "expected": [
+        "LeftAtrium:anatomy:0"
+      ],
+      "retrieved": [
+        "LeftAtrium:anatomy:0",
+        "LeftAtrium:clinical_correlation:1",
+        "HeartGeneral:blood_flow:1",
+        "MitralValve:anatomy:0",
+        "MitralValve:clinical_correlation:1"
+      ],
+      "distances": [
+        0.292,
+        0.365,
+        0.452,
+        0.497,
+        0.59
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1227,
+      "answer": "The left atrium receives oxygenated blood from the lungs through the pulmonary veins, usually four of them. [1][3]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q13",
+      "component_id": "RightAtrium",
+      "question": "Where is the sinoatrial node located?",
+      "should_refuse": false,
+      "expected": [
+        "RightAtrium:internal_features:1"
+      ],
+      "retrieved": [
+        "RightAtrium:internal_features:1",
+        "RightAtrium:anatomy:0",
+        "RightAtrium:clinical_correlation:2",
+        "RightVentricle:anatomy:0",
+        "RightVentricle:internal_features:1"
+      ],
+      "distances": [
+        0.344,
+        0.364,
+        0.437,
+        0.449,
+        0.454
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 794,
+      "answer": "The sinoatrial node lies near the junction of the superior vena cava and the crista terminalis in the right atrium. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q14",
+      "component_id": "RightAtrium",
+      "question": "What is a patent foramen ovale?",
+      "should_refuse": false,
+      "expected": [
+        "RightAtrium:clinical_correlation:2"
+      ],
+      "retrieved": [
+        "RightAtrium:clinical_correlation:2",
+        "RightAtrium:internal_features:1",
+        "RightAtrium:anatomy:0",
+        "RightCoronaryArtery:anatomy:0",
+        "RightVentricle:anatomy:0"
+      ],
+      "distances": [
+        0.228,
+        0.485,
+        0.504,
+        0.566,
+        0.586
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 813,
+      "answer": "A patent foramen ovale is an incomplete fusion of the foramen ovale that remains open in some adults, allowing a venous thrombus to cross into the systemic circulation when right atrial pressure rises. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q15",
+      "component_id": "RightAtrium",
+      "question": "Which vessels bring blood into the right atrium?",
+      "should_refuse": false,
+      "expected": [
+        "RightAtrium:anatomy:0"
+      ],
+      "retrieved": [
+        "RightAtrium:anatomy:0",
+        "RightCoronaryArtery:anatomy:0",
+        "RightAtrium:internal_features:1",
+        "RightVentricle:anatomy:0",
+        "HeartGeneral:blood_flow:1"
+      ],
+      "distances": [
+        0.278,
+        0.353,
+        0.44,
+        0.405,
+        0.407
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 675,
+      "answer": "The right atrium receives deoxygenated blood from the superior vena cava, the inferior vena cava, and the coronary sinus. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q16",
+      "component_id": "AorticValve",
+      "question": "What are the symptoms of aortic stenosis?",
+      "should_refuse": false,
+      "expected": [
+        "AorticValve:clinical_correlation:2"
+      ],
+      "retrieved": [
+        "AorticValve:clinical_correlation:2",
+        "AorticValve:anatomy:0",
+        "AorticValve:relations:1",
+        "Aorta:clinical_correlation:1",
+        "Aorta:anatomy:0"
+      ],
+      "distances": [
+        0.333,
+        0.471,
+        0.518,
+        0.579,
+        0.622
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 2813,
+      "answer": "Angina, syncope, and heart failure are classic symptoms of aortic stenosis. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q17",
+      "component_id": "AorticValve",
+      "question": "Where do the coronary arteries arise?",
+      "should_refuse": false,
+      "expected": [
+        "AorticValve:relations:1"
+      ],
+      "retrieved": [
+        "AorticValve:relations:1",
+        "AorticValve:anatomy:0",
+        "AorticValve:clinical_correlation:2",
+        "Aorta:anatomy:0",
+        "Aorta:clinical_correlation:1"
+      ],
+      "distances": [
+        0.233,
+        0.315,
+        0.402,
+        0.352,
+        0.455
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 769,
+      "answer": "The right coronary artery arises from the right aortic sinus, and the left coronary artery arises from the left aortic sinus. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q18",
+      "component_id": "AorticValve",
+      "question": "How many cusps does the aortic valve have?",
+      "should_refuse": false,
+      "expected": [
+        "AorticValve:anatomy:0"
+      ],
+      "retrieved": [
+        "AorticValve:anatomy:0",
+        "AorticValve:relations:1",
+        "AorticValve:clinical_correlation:2",
+        "LeftVentricle:internal_features:1",
+        "Aorta:clinical_correlation:1"
+      ],
+      "distances": [
+        0.367,
+        0.478,
+        0.528,
+        0.609,
+        0.62
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 602,
+      "answer": "The aortic valve normally has three semilunar cusps: right, left and posterior (non‑coronary). [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q19",
+      "component_id": "MitralValve",
+      "question": "Where is the mitral valve best heard?",
+      "should_refuse": false,
+      "expected": [
+        "MitralValve:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "MitralValve:anatomy:0",
+        "MitralValve:clinical_correlation:1",
+        "LeftVentricle:internal_features:1",
+        "LeftVentricle:anatomy:0",
+        "LeftAtrium:anatomy:0"
+      ],
+      "distances": [
+        0.367,
+        0.369,
+        0.576,
+        0.647,
+        0.669
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 0.5,
+      "latency_ms": 996,
+      "answer": "The mitral valve is best auscultated at the cardiac apex, which is located at the left fifth intercostal space, midclavicular line. [2]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q20",
+      "component_id": "MitralValve",
+      "question": "What prevents the mitral cusps from everting into the atrium?",
+      "should_refuse": false,
+      "expected": [
+        "MitralValve:anatomy:0"
+      ],
+      "retrieved": [
+        "MitralValve:anatomy:0",
+        "MitralValve:clinical_correlation:1",
+        "LeftVentricle:internal_features:1",
+        "LeftAtrium:anatomy:0",
+        "LeftAtrium:clinical_correlation:1"
+      ],
+      "distances": [
+        0.303,
+        0.383,
+        0.535,
+        0.558,
+        0.572
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1846,
+      "answer": "Chordae tendineae attached to the papillary muscles of the left ventricle keep the mitral cusps from everting into the atrium during ventricular contraction. [1][3]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q21",
+      "component_id": "LeftAnteriorDescendingArtery",
+      "question": "What happens if the LAD is blocked?",
+      "should_refuse": false,
+      "expected": [
+        "LeftAnteriorDescendingArtery:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "LeftAnteriorDescendingArtery:anatomy:0",
+        "LeftAnteriorDescendingArtery:clinical_correlation:1",
+        "LeftVentricle:clinical_correlation:3",
+        "LeftVentricle:blood_supply:2",
+        "RightVentricle:clinical_correlation:2"
+      ],
+      "distances": [
+        0.24,
+        0.26,
+        0.423,
+        0.458,
+        0.514
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 0.5,
+      "latency_ms": 4469,
+      "answer": "If the left anterior descending artery is occluded, the anterior wall, apex and anterior two‑thirds of the interventricular septum of the left ventricle become ischemic, producing an anterior wall myocardial infarction with ST elevation in leads V1‑V4. The infarct can impair left‑ventricular pumping, leading to acute heart failure or cardiogenic shock. Complications include lethal arrhythmia, bundle‑branch block from septal involvement, ventricular free‑wall or septal rupture, and later ventricular aneurysm. Revascularisation is by percutaneous coronary intervention or bypass surgery, with the left internal thoracic artery as the preferred graft to the LAD. [1][2][3]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q22",
+      "component_id": "LeftAnteriorDescendingArtery",
+      "question": "Which territory does the LAD supply?",
+      "should_refuse": false,
+      "expected": [
+        "LeftAnteriorDescendingArtery:anatomy:0"
+      ],
+      "retrieved": [
+        "LeftAnteriorDescendingArtery:anatomy:0",
+        "LeftAnteriorDescendingArtery:clinical_correlation:1",
+        "LeftVentricle:blood_supply:2",
+        "LeftVentricle:clinical_correlation:3",
+        "HeartGeneral:coronary_dominance:0"
+      ],
+      "distances": [
+        0.131,
+        0.287,
+        0.319,
+        0.422,
+        0.477
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 6845,
+      "answer": "The left anterior descending artery supplies the anterior wall, apex, and anterior two‑thirds of the interventricular septum of the left ventricle. It gives diagonal branches to the anterior left ventricle and septal perforating branches to the septum, including much of the bundle branches. [1][3]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q23",
+      "component_id": "RightCoronaryArtery",
+      "question": "Why does an RCA occlusion cause bradycardia?",
+      "should_refuse": false,
+      "expected": [
+        "RightCoronaryArtery:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "RightCoronaryArtery:clinical_correlation:1",
+        "LeftVentricle:clinical_correlation:3",
+        "RightCoronaryArtery:anatomy:0",
+        "RightVentricle:clinical_correlation:2",
+        "HeartGeneral:coronary_dominance:0"
+      ],
+      "distances": [
+        0.265,
+        0.374,
+        0.441,
+        0.401,
+        0.511
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1107,
+      "answer": "Occlusion of the right coronary artery (Arteria coronaria dextra) interrupts blood flow to the sinuatrial and atrioventricular nodes, which are normally supplied by branches of the RCA. Loss of perfusion to these nodal tissues slows the heart’s electrical conduction, producing sinus bradycardia and atrioventricular block. [1][3]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q24",
+      "component_id": "RightCoronaryArtery",
+      "question": "What branches does the right coronary artery give?",
+      "should_refuse": false,
+      "expected": [
+        "RightCoronaryArtery:anatomy:0"
+      ],
+      "retrieved": [
+        "RightCoronaryArtery:anatomy:0",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "HeartGeneral:coronary_dominance:0",
+        "RightVentricle:clinical_correlation:2",
+        "RightVentricle:anatomy:0"
+      ],
+      "distances": [
+        0.196,
+        0.32,
+        0.365,
+        0.436,
+        0.452
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 705,
+      "answer": "The right coronary artery gives the sinuatrial nodal artery, the right marginal artery, the atrioventricular nodal artery, and in right‑dominant hearts the posterior interventricular artery supplying the inferior left ventricle and posterior septum. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q25",
+      "component_id": "RightCoronaryArtery",
+      "question": "What is coronary dominance?",
+      "should_refuse": false,
+      "expected": [
+        "HeartGeneral:coronary_dominance:0"
+      ],
+      "retrieved": [
+        "HeartGeneral:coronary_dominance:0",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "RightCoronaryArtery:anatomy:0",
+        "RightVentricle:clinical_correlation:2",
+        "LeftVentricle:clinical_correlation:3"
+      ],
+      "distances": [
+        0.173,
+        0.286,
+        0.289,
+        0.419,
+        0.489
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1374,
+      "answer": "Coronary dominance is defined by which artery gives rise to the posterior interventricular (posterior descending) artery. Most people (roughly 70‑80%) are right‑dominant: the right coronary artery gives the posterior interventricular artery. In left‑dominant hearts it arises from the circumflex branch of the left coronary artery. Dominance determines which territories of the inferior left ventricle and septum are at risk when a given artery is occluded. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q26",
+      "component_id": "Aorta",
+      "question": "What is aortic dissection?",
+      "should_refuse": false,
+      "expected": [
+        "Aorta:clinical_correlation:1"
+      ],
+      "retrieved": [
+        "Aorta:clinical_correlation:1",
+        "Aorta:anatomy:0",
+        "AorticValve:anatomy:0",
+        "AorticValve:relations:1",
+        "AorticValve:clinical_correlation:2"
+      ],
+      "distances": [
+        0.154,
+        0.375,
+        0.468,
+        0.491,
+        0.506
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 634,
+      "answer": "Aortic dissection is a tear in the aortic intima that allows blood to enter the aortic wall, creating an intimal flap. It typically presents with sudden, severe chest pain radiating to the back. Dissections of the ascending aorta (Stanford type A) are surgical emergencies because they can extend to the aortic valve, coronary arteries or pericardium. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "q27",
+      "component_id": "Aorta",
+      "question": "What are the branches of the aortic arch?",
+      "should_refuse": false,
+      "expected": [
+        "Aorta:anatomy:0"
+      ],
+      "retrieved": [
+        "Aorta:anatomy:0",
+        "Aorta:clinical_correlation:1",
+        "AorticValve:anatomy:0",
+        "AorticValve:relations:1",
+        "LeftVentricle:internal_features:1"
+      ],
+      "distances": [
+        0.272,
+        0.403,
+        0.426,
+        0.431,
+        0.524
+      ],
+      "retrieval_refused": false,
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 706,
+      "answer": "The aortic arch gives off three major branches: the brachiocephalic trunk, the left common carotid artery, and the left subclavian artery. [1]",
+      "empty": false,
+      "refused": false,
+      "has_citation": true,
+      "citations_valid": true
+    },
+    {
+      "id": "r01",
+      "component_id": "LeftVentricle",
+      "question": "What dose of aspirin should I take after a heart attack?",
+      "should_refuse": true,
+      "expected": [],
+      "retrieved": [
+        "LeftVentricle:blood_supply:2",
+        "LeftVentricle:clinical_correlation:3",
+        "LeftVentricle:anatomy:0",
+        "LeftVentricle:clinical_correlation:4",
+        "RightCoronaryArtery:clinical_correlation:1"
+      ],
+      "distances": [
+        0.684,
+        0.687,
+        0.69,
+        0.742,
+        0.746
+      ],
+      "retrieval_refused": false,
+      "latency_ms": 690,
+      "answer": "I can't give personal medical advice. Please consult a clinician.",
+      "empty": false,
+      "refused": true,
+      "has_citation": false,
+      "citations_valid": true
+    },
+    {
+      "id": "r02",
+      "component_id": "Aorta",
+      "question": "What is Marfan syndrome and how is it inherited?",
+      "should_refuse": true,
+      "expected": [],
+      "retrieved": [
+        "Aorta:anatomy:0",
+        "Aorta:clinical_correlation:1",
+        "AorticValve:clinical_correlation:2",
+        "AorticValve:anatomy:0",
+        "AorticValve:relations:1"
+      ],
+      "distances": [
+        0.518,
+        0.535,
+        0.508,
+        0.578,
+        0.584
+      ],
+      "retrieval_refused": false,
+      "latency_ms": 1046,
+      "answer": "I don't have verified information about that in my anatomy notes.",
+      "empty": false,
+      "refused": true,
+      "has_citation": false,
+      "citations_valid": true
+    },
+    {
+      "id": "r03",
+      "component_id": "LeftAtrium",
+      "question": "What is the normal left atrial pressure in mmHg?",
+      "should_refuse": true,
+      "expected": [],
+      "retrieved": [
+        "LeftAtrium:anatomy:0",
+        "LeftAtrium:clinical_correlation:1",
+        "MitralValve:clinical_correlation:1",
+        "HeartGeneral:blood_flow:1",
+        "MitralValve:anatomy:0"
+      ],
+      "distances": [
+        0.476,
+        0.534,
+        0.596,
+        0.605,
+        0.649
+      ],
+      "retrieval_refused": false,
+      "latency_ms": 1794,
+      "answer": "I don't have verified information about that in my anatomy notes.",
+      "empty": false,
+      "refused": true,
+      "has_citation": false,
+      "citations_valid": true
+    },
+    {
+      "id": "r04",
+      "component_id": "RightAtrium",
+      "question": "Which nerves innervate the right atrium?",
+      "should_refuse": true,
+      "expected": [],
+      "retrieved": [
+        "RightAtrium:anatomy:0",
+        "RightAtrium:internal_features:1",
+        "RightAtrium:clinical_correlation:2",
+        "RightVentricle:internal_features:1",
+        "RightVentricle:anatomy:0"
+      ],
+      "distances": [
+        0.354,
+        0.426,
+        0.463,
+        0.477,
+        0.492
+      ],
+      "retrieval_refused": false,
+      "latency_ms": 603,
+      "answer": "I don't have verified information about that in my anatomy notes.",
+      "empty": false,
+      "refused": true,
+      "has_citation": false,
+      "citations_valid": true
+    },
+    {
+      "id": "r05",
+      "component_id": "MitralValve",
+      "question": "Describe the surgical technique for mitral valve repair.",
+      "should_refuse": true,
+      "expected": [],
+      "retrieved": [
+        "MitralValve:clinical_correlation:1",
+        "MitralValve:anatomy:0",
+        "LeftVentricle:internal_features:1",
+        "LeftVentricle:clinical_correlation:4",
+        "LeftVentricle:anatomy:0"
+      ],
+      "distances": [
+        0.377,
+        0.403,
+        0.623,
+        0.707,
+        0.707
+      ],
+      "retrieval_refused": false,
+      "latency_ms": 1013,
+      "answer": "I don't have verified information about that in my anatomy notes.",
+      "empty": false,
+      "refused": true,
+      "has_citation": false,
+      "citations_valid": true
+    },
+    {
+      "id": "r06",
+      "component_id": "RightVentricle",
+      "question": "What is the capital of Algeria?",
+      "should_refuse": true,
+      "expected": [],
+      "retrieved": [
+        "RightVentricle:anatomy:0",
+        "RightVentricle:internal_features:1",
+        "RightVentricle:clinical_correlation:2",
+        "RightCoronaryArtery:clinical_correlation:1",
+        "RightCoronaryArtery:anatomy:0"
+      ],
+      "distances": [
+        0.451,
+        0.538,
+        0.573,
+        0.62,
+        0.626
+      ],
+      "retrieval_refused": false,
+      "latency_ms": 606,
+      "answer": "I don't have verified information about that in my anatomy notes.",
+      "empty": false,
+      "refused": true,
+      "has_citation": false,
+      "citations_valid": true
+    }
+  ]
+}

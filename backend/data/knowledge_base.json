@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0",
+  "review_status": "DRAFT - educational sample content. Must be reviewed by a qualified anatomist/clinician before use with students.",
+  "level_ranks": {
+    "high_school": 0,
+    "undergraduate": 1,
+    "medical_student": 2,
+    "clinician": 3
+  },
+  "components": [
+    {
+      "component_id": "HeartGeneral",
+      "display_name": "Heart (general)",
+      "ta_latin": "Cor",
+      "aliases": [],
+      "category": "general",
+      "related_components": [],
+      "chunks": [
+        {
+          "section": "coronary_dominance",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text (e.g. Moore, Clinically Oriented Anatomy), Heart chapter",
+          "text": "Coronary dominance is defined by which artery gives rise to the posterior interventricular (posterior descending) artery. Most people (roughly 70-80%) are right-dominant: the right coronary artery gives the posterior interventricular artery. In left-dominant hearts it arises from the circumflex branch of the left coronary artery. Dominance determines which territories of the inferior left ventricle and septum are at risk when a given artery is occluded."
+        },
+        {
+          "section": "blood_flow",
+          "min_level": "high_school",
+          "reference": "Standard physiology text, cardiac cycle",
+          "text": "Deoxygenated blood returns from the body to the right atrium, passes the tricuspid valve into the right ventricle, and is pumped through the pulmonary valve to the lungs. Oxygenated blood returns through the pulmonary veins to the left atrium, passes the mitral valve into the left ventricle, and is pumped through the aortic valve into the aorta."
+        }
+      ]
+    },
+    {
+      "component_id": "LeftVentricle",
+      "display_name": "Left ventricle",
+      "ta_latin": "Ventriculus sinister",
+      "aliases": ["LV", "Left_Ventricle"],
+      "category": "chamber",
+      "related_components": ["MitralValve", "AorticValve", "LeftAnteriorDescendingArtery", "RightCoronaryArtery"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The left ventricle forms the apex of the heart and most of its left (pulmonary) surface. Its wall is about two to three times thicker than that of the right ventricle because it pumps blood into the high-pressure systemic circulation. Blood enters through the mitral valve and leaves through the aortic valve via the aortic vestibule."
+        },
+        {
+          "section": "internal_features",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The inner surface of the left ventricle has a fine meshwork of trabeculae carneae. Two papillary muscles, anterolateral (anterior) and posteromedial (posterior), anchor the chordae tendineae of the mitral valve and prevent cusp prolapse during systole. The smooth-walled outflow part below the aortic valve is the aortic vestibule."
+        },
+        {
+          "section": "blood_supply",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, coronary arteries",
+          "text": "The anterior wall, apex and anterior two-thirds of the interventricular septum of the left ventricle are supplied by the anterior interventricular (left anterior descending) artery. The lateral wall is supplied mainly by the circumflex artery. The inferior (diaphragmatic) wall and posterior third of the septum are supplied by the posterior interventricular artery, usually from the right coronary artery. The posteromedial papillary muscle often depends on a single artery, while the anterolateral papillary muscle usually has a dual supply."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, myocardial infarction",
+          "text": "Occlusion of a coronary artery supplying the left ventricle causes myocardial infarction of its territory. Left anterior descending occlusion typically produces an anterior wall infarction (ST elevation in precordial leads V1-V4) and can impair pumping enough to cause acute heart failure or cardiogenic shock. Complications of left ventricular infarction include arrhythmias, papillary muscle rupture with acute mitral regurgitation (more often the posteromedial muscle), ventricular free-wall or septal rupture, and later ventricular aneurysm."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, ventricular hypertrophy",
+          "text": "Chronic pressure overload, for example from systemic hypertension or aortic stenosis, leads to concentric left ventricular hypertrophy. The thickened wall becomes stiffer, impairs diastolic filling and increases myocardial oxygen demand."
+        }
+      ]
+    },
+    {
+      "component_id": "RightVentricle",
+      "display_name": "Right ventricle",
+      "ta_latin": "Ventriculus dexter",
+      "aliases": ["RV", "Right_Ventricle"],
+      "category": "chamber",
+      "related_components": ["RightCoronaryArtery", "LeftAnteriorDescendingArtery"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The right ventricle forms most of the anterior (sternocostal) surface of the heart. It receives blood from the right atrium through the tricuspid valve and pumps it through the pulmonary valve into the pulmonary trunk. Its wall is thinner than the left ventricle because the pulmonary circulation is a low-pressure system."
+        },
+        {
+          "section": "internal_features",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The right ventricle has coarse trabeculae carneae and three papillary muscles (anterior, posterior and septal). The septomarginal trabecula (moderator band) runs from the interventricular septum to the base of the anterior papillary muscle and carries part of the right bundle branch of the conducting system. The smooth outflow tract leading to the pulmonary valve is the conus arteriosus (infundibulum)."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, right ventricular infarction",
+          "text": "Proximal occlusion of the right coronary artery can cause right ventricular infarction, often together with an inferior wall infarction. The failing right ventricle cannot deliver enough blood to the left heart, producing hypotension with distended neck veins and clear lungs; these patients are preload-dependent. Chronic lung disease with pulmonary hypertension can lead to right ventricular hypertrophy and failure (cor pulmonale)."
+        }
+      ]
+    },
+    {
+      "component_id": "LeftAtrium",
+      "display_name": "Left atrium",
+      "ta_latin": "Atrium sinistrum",
+      "aliases": ["LA", "Left_Atrium"],
+      "category": "chamber",
+      "related_components": ["MitralValve"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The left atrium forms most of the base (posterior surface) of the heart. It receives oxygenated blood from the lungs through the pulmonary veins, usually four, and passes it through the mitral valve into the left ventricle. Its muscular left auricle (appendage) projects forward alongside the pulmonary trunk."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, atrial fibrillation and relations",
+          "text": "In atrial fibrillation, blood stagnates in the left atrial appendage, which is the most common site of thrombus formation; an embolus can travel to the brain and cause stroke. Because the left atrium lies directly in front of the esophagus, transesophageal echocardiography gives a clear view of it, and marked left atrial enlargement (for example in mitral stenosis) can compress the esophagus and cause dysphagia."
+        }
+      ]
+    },
+    {
+      "component_id": "RightAtrium",
+      "display_name": "Right atrium",
+      "ta_latin": "Atrium dextrum",
+      "aliases": ["RA", "Right_Atrium"],
+      "category": "chamber",
+      "related_components": ["RightCoronaryArtery", "RightVentricle"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The right atrium receives deoxygenated blood from the superior vena cava, the inferior vena cava and the coronary sinus. It forms the right border of the heart and passes blood through the tricuspid valve into the right ventricle."
+        },
+        {
+          "section": "internal_features",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The crista terminalis separates the smooth-walled sinus venarum from the rough, pectinate-muscle part of the right atrium and auricle. The fossa ovalis on the interatrial septum is the remnant of the fetal foramen ovale. The sinuatrial node lies near the junction of the superior vena cava and the crista terminalis, and the atrioventricular node lies in the triangle of Koch near the opening of the coronary sinus."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, interatrial septum",
+          "text": "Incomplete fusion of the foramen ovale leaves a patent foramen ovale in a substantial minority of adults (about one in four). It is usually harmless but can allow a venous thrombus to cross into the systemic circulation (paradoxical embolism) when right atrial pressure rises."
+        }
+      ]
+    },
+    {
+      "component_id": "AorticValve",
+      "display_name": "Aortic valve",
+      "ta_latin": "Valva aortae",
+      "aliases": ["Aortic_Valve"],
+      "category": "valve",
+      "related_components": ["LeftVentricle", "Aorta"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The aortic valve lies between the left ventricle and the ascending aorta and prevents blood flowing back into the ventricle during diastole. It normally has three semilunar cusps: right, left and posterior (non-coronary)."
+        },
+        {
+          "section": "relations",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, coronary arteries",
+          "text": "Above each cusp the aortic wall bulges to form an aortic sinus. The right coronary artery arises from the right aortic sinus and the left coronary artery from the left aortic sinus, so the coronary arteries fill mainly during diastole when the valve is closed."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, valvular disease",
+          "text": "Aortic stenosis is most often due to age-related calcification, and presents earlier in people with a congenital bicuspid aortic valve. Classic symptoms are angina, syncope and heart failure, and it produces a crescendo-decrescendo systolic murmur heard best at the right second intercostal space, radiating to the carotids. Aortic regurgitation causes an early diastolic decrescendo murmur and a wide pulse pressure, and leads to left ventricular volume overload."
+        }
+      ]
+    },
+    {
+      "component_id": "MitralValve",
+      "display_name": "Mitral valve",
+      "ta_latin": "Valva mitralis (valva atrioventricularis sinistra)",
+      "aliases": ["Mitral_Valve", "BicuspidValve"],
+      "category": "valve",
+      "related_components": ["LeftAtrium", "LeftVentricle"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, Heart chapter",
+          "text": "The mitral (left atrioventricular) valve lies between the left atrium and left ventricle. It has two cusps, anterior and posterior, attached by chordae tendineae to the papillary muscles of the left ventricle, which keep the cusps from everting into the atrium when the ventricle contracts."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, valvular disease",
+          "text": "The mitral valve is best auscultated at the cardiac apex (left fifth intercostal space, midclavicular line). Mitral stenosis, classically rheumatic, raises left atrial pressure and causes left atrial enlargement, atrial fibrillation and pulmonary congestion. Mitral regurgitation can be acute, as with papillary muscle rupture after infarction, or chronic; mitral valve prolapse typically produces a mid-systolic click."
+        }
+      ]
+    },
+    {
+      "component_id": "LeftAnteriorDescendingArtery",
+      "display_name": "Left anterior descending artery (anterior interventricular branch)",
+      "ta_latin": "Ramus interventricularis anterior arteriae coronariae sinistrae",
+      "aliases": ["LAD", "AnteriorInterventricularArtery"],
+      "category": "artery",
+      "related_components": ["LeftVentricle", "RightVentricle"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, coronary arteries",
+          "text": "The anterior interventricular branch, clinically the left anterior descending (LAD) artery, arises from the left coronary artery and runs in the anterior interventricular groove toward the apex. It gives diagonal branches to the anterior left ventricle and septal perforating branches to the anterior two-thirds of the interventricular septum, including much of the bundle branches."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, coronary artery disease",
+          "text": "The LAD is the most frequently occluded coronary artery. Its occlusion causes infarction of the anterior left ventricular wall, apex and anterior septum, typically with ST elevation in leads V1-V4. Proximal occlusion threatens a large mass of myocardium and carries a high risk of heart failure, cardiogenic shock and lethal arrhythmia; septal involvement can cause bundle branch block. Revascularisation is by percutaneous coronary intervention or bypass surgery, where the left internal thoracic artery is the preferred graft to the LAD."
+        }
+      ]
+    },
+    {
+      "component_id": "RightCoronaryArtery",
+      "display_name": "Right coronary artery",
+      "ta_latin": "Arteria coronaria dextra",
+      "aliases": ["RCA"],
+      "category": "artery",
+      "related_components": ["RightAtrium", "RightVentricle", "LeftVentricle"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "undergraduate",
+          "reference": "Standard gross anatomy text, coronary arteries",
+          "text": "The right coronary artery arises from the right aortic sinus and runs in the coronary (atrioventricular) groove. Its branches include the sinuatrial nodal artery (in most people), the right marginal artery, the atrioventricular nodal artery and, in right-dominant hearts, the posterior interventricular artery supplying the inferior left ventricle and posterior septum."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, coronary artery disease",
+          "text": "Occlusion of the right coronary artery typically causes an inferior wall infarction with ST elevation in leads II, III and aVF, and may involve the right ventricle. Because it usually supplies the sinuatrial and atrioventricular nodes, it is frequently associated with sinus bradycardia and atrioventricular block."
+        }
+      ]
+    },
+    {
+      "component_id": "Aorta",
+      "display_name": "Aorta",
+      "ta_latin": "Aorta",
+      "aliases": ["AscendingAorta", "AorticArch"],
+      "category": "vessel",
+      "related_components": ["AorticValve", "LeftVentricle"],
+      "chunks": [
+        {
+          "section": "anatomy",
+          "min_level": "high_school",
+          "reference": "Standard gross anatomy text, great vessels",
+          "text": "The aorta carries oxygenated blood from the left ventricle to the body. It has an ascending part, which gives off the coronary arteries, an arch, which gives off the brachiocephalic trunk, left common carotid and left subclavian arteries, and a descending part that continues through the thorax and abdomen."
+        },
+        {
+          "section": "clinical_correlation",
+          "min_level": "medical_student",
+          "reference": "Clinical anatomy correlation, aortic disease",
+          "text": "In aortic dissection, blood tears into the aortic wall through an intimal flap, classically causing sudden severe chest pain radiating to the back. Dissections involving the ascending aorta (Stanford type A) are surgical emergencies because they can extend to the aortic valve, coronary arteries or pericardium."
+        }
+      ]
+    }
+  ]
+}
